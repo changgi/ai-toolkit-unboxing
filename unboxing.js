@@ -189,7 +189,7 @@
   /* ---------------- section: tools (flip cards) ---------------- */
   function tplTools() {
     var t = SITE.tools || {};
-    var html = '<section class="tools" id="tools"><div class="tools-inner">';
+    var html = '<section class="tools" id="' + esc(t.id || 'tools') + '"><div class="tools-inner">';
     html += '<div class="section-head reveal"><p class="tag">' + esc(t.kicker) + '</p><h2 class="h2-big">' + esc(t.heading) + '</h2>' +
       (t.sub ? '<p class="section-sub">' + esc(t.sub) + '</p>' : '') + '</div>';
     (t.groups || []).forEach(function (g, gi) {
