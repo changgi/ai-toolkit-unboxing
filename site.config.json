@@ -9,7 +9,8 @@
     "ogTitle": "UNBOXING AI TOOLKIT — 송창기 AI 툴킷·MCP 쇼케이스",
     "ogDescription": "기록관리 현장에서 실전으로 검증한 MCP·하네스·크롬 확장을 한 상자에.",
     "ogFoot": "UNBOXING AI TOOLKIT · MCP · HARNESS · EXTENSIONS",
-    "baseUrl": ""
+    "baseUrl": "https://toolkit.archives.ai.kr/",
+    "canonical": "https://toolkit.archives.ai.kr/"
   },
   "theme": {
     "paper": "#EAE6DF",
